@@ -1,0 +1,18 @@
+# 1. Ignorar TODO por defecto
+*
+
+# 2. Permitir entrar en carpetas (CRUCIAL)
+!*/
+
+# 3. Lista Blanca (Tus extensiones permitidas)
+!*.m
+#!*.tex
+!*.c
+!*.h
+#!*.cpp
+
+# 4. Archivos de sistema de Git (Necesarios)
+!.gitignore
+!README.md
+# git rm -r cached .
+# git rm -f -r cached . forzado
